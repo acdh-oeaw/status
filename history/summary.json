@@ -69,11 +69,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/baserow.acdh-dev.oeaw.ac.at.ico",
     "slug": "baserow",
     "status": "down",
-    "uptime": "99.40%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.75%",
+    "uptime": "99.38%",
+    "uptimeDay": "77.61%",
+    "uptimeWeek": "96.80%",
+    "uptimeMonth": "99.26%",
+    "uptimeYear": "99.69%",
     "time": 2434,
     "timeDay": 1206,
     "timeWeek": 2148,
@@ -96,7 +96,7 @@
       "2026-07-16": 142,
       "2026-08-17": 74,
       "2026-09-10": 255,
-      "2026-12-27": 2
+      "2026-12-27": 322
     }
   },
   {
@@ -173,17 +173,17 @@
     "url": "https://mattermost.acdh.oeaw.ac.at/login",
     "icon": "https://icons.duckduckgo.com/ip3/mattermost.acdh.oeaw.ac.at.ico",
     "slug": "mattermost",
-    "status": "up",
+    "status": "down",
     "uptime": "99.33%",
-    "uptimeDay": "91.69%",
+    "uptimeDay": "91.65%",
     "uptimeWeek": "98.81%",
     "uptimeMonth": "99.73%",
     "uptimeYear": "99.82%",
     "time": 1122,
-    "timeDay": 1258,
-    "timeWeek": 1434,
-    "timeMonth": 1492,
-    "timeYear": 1161,
+    "timeDay": 1197,
+    "timeWeek": 1391,
+    "timeMonth": 1476,
+    "timeYear": 1160,
     "dailyMinutesDown": {
       "2025-12-30": 52,
       "2026-01-29": 158,
@@ -197,7 +197,7 @@
       "2026-06-03": 37,
       "2026-08-17": 29,
       "2026-08-20": 34,
-      "2026-12-27": 120
+      "2026-12-27": 121
     }
   },
   {
@@ -249,12 +249,12 @@
     "status": "up",
     "uptime": "99.51%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "95.98%",
+    "uptimeWeek": "97.55%",
     "uptimeMonth": "98.71%",
     "uptimeYear": "99.81%",
     "time": 787,
     "timeDay": 912,
-    "timeWeek": 940,
+    "timeWeek": 977,
     "timeMonth": 834,
     "timeYear": 780,
     "dailyMinutesDown": {
