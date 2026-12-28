@@ -1,7 +1,7 @@
 url: https://dhcr.clarin-dariah.eu
-status: down
-code: 503
-responseTime: 31047
-lastUpdated: 2026-12-28T02:23:47.737Z
+status: up
+code: 200
+responseTime: 6734
+lastUpdated: 2026-12-28T02:44:26.383Z
 startTime: 2023-08-24T12:04:50.931Z
 generator: Upptime <https://github.com/upptime/upptime>
